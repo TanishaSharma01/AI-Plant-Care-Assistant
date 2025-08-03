@@ -37,7 +37,7 @@ A sophisticated **AI-powered plant care assistant** that helps users identify pl
 ### Setup
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/TanishaSharma01/AI-Plant-Care-Assistant.git
 cd AI-Plant-Care-Assistant/backend
 
 # Create virtual environment

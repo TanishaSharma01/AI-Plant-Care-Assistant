@@ -220,4 +220,4 @@ Returns status of:
 
 ---
 
-**Built with ❤️ for plant lovers everywhere** 🌿
+**Built with ❤️ for plant lovers everywhere 🌿 by Tanisha Sharma** 
